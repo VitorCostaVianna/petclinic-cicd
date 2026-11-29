@@ -63,7 +63,7 @@ render({})
 pages = {}
 for _ in range(2):
     texts = [norm(p.extract_text()) for p in PdfReader(str(OUT)).pages]
-    pages, start = {}, 3  # pula capa, historico e indice
+    pages, start = {}, 2  # pula capa e historico/indice
     for hid, title in heads.items():
         for i in range(start, len(texts)):
             if norm(title) in texts[i]:

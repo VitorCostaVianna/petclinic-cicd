@@ -6,7 +6,7 @@
 <style>
 @page {
   size: A4;
-  margin: 2.6cm 2cm 2.2cm 2.2cm;
+  margin: 2.3cm 1.8cm 2cm 1.9cm;
   @top-left { content: "Spring PetClinic (petclinic-cicd)\A Plano de Gerenciamento de Configuração"; white-space: pre; font: 8.5pt Arial, sans-serif; color: #333; vertical-align: bottom; padding-bottom: 6pt; }
   @top-right { content: "Versão: 1.0\A Data: 29/11/2026"; white-space: pre; text-align: right; font: 8.5pt Arial, sans-serif; color: #333; vertical-align: bottom; padding-bottom: 6pt; }
   @bottom-left { content: "Confidencial"; font: 8.5pt Arial, sans-serif; color: #333; }
@@ -19,7 +19,7 @@
 }
 * { box-sizing: border-box; }
 html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-body { font-family: Arial, Helvetica, sans-serif; font-size: 10pt; line-height: 1.38; color: #000; margin: 0; background: #fff; }
+body { font-family: Arial, Helvetica, sans-serif; font-size: 9.5pt; line-height: 1.32; color: #000; margin: 0; background: #fff; }
 .cover { height: 24.5cm; display: flex; flex-direction: column; break-after: page; }
 .cover .org { text-align: right; font-size: 13pt; font-weight: bold; margin-top: 1cm; }
 .cover .org small { display: block; font-weight: normal; font-size: 10.5pt; margin-top: 4pt; }
@@ -31,16 +31,16 @@ body { font-family: Arial, Helvetica, sans-serif; font-size: 10pt; line-height: 
 .cover .team table { width: 100%; }
 .pagebreak { break-before: page; }
 h1.doc { font-size: 18pt; text-align: center; margin: 0 0 18pt; }
-h1 { font-size: 14pt; margin: 18pt 0 7pt; break-after: avoid; }
-h2 { font-size: 12pt; margin: 14pt 0 5pt; break-after: avoid; }
-h3 { font-size: 10.5pt; margin: 11pt 0 4pt; break-after: avoid; }
-h4 { font-size: 10pt; margin: 9pt 0 3pt; break-after: avoid; font-style: italic; }
-p { margin: 0 0 6pt; text-align: justify; }
+h1 { font-size: 13pt; margin: 14pt 0 5pt; break-after: avoid; }
+h2 { font-size: 11.5pt; margin: 11pt 0 4pt; break-after: avoid; }
+h3 { font-size: 10pt; margin: 9pt 0 3pt; break-after: avoid; }
+h4 { font-size: 9.5pt; margin: 7pt 0 2pt; break-after: avoid; font-style: italic; }
+p { margin: 0 0 5pt; text-align: justify; }
 ul, ol { margin: 0 0 7pt; padding-left: 20pt; }
 li { margin-bottom: 2pt; }
-table { border-collapse: collapse; width: 100%; margin: 4pt 0 9pt; font-size: 8.5pt; line-height: 1.3; break-inside: auto; }
+table { border-collapse: collapse; width: 100%; margin: 4pt 0 9pt; font-size: 8pt; line-height: 1.25; break-inside: auto; }
 tr { break-inside: avoid; }
-th, td { border: 0.6pt solid #000; padding: 2.5pt 4pt; vertical-align: top; text-align: left; }
+th, td { border: 0.6pt solid #000; padding: 2pt 4pt; vertical-align: top; text-align: left; }
 th { background: #e6e6e6; }
 caption { caption-side: top; text-align: left; font-weight: bold; font-size: 9pt; padding-bottom: 3pt; }
 code { font-family: Consolas, "Courier New", monospace; font-size: 0.92em; }
@@ -51,12 +51,12 @@ figure { margin: 8pt 0 14pt; text-align: center; break-inside: avoid; }
 figure img { max-width: 100%; max-height: 9cm; border: 0.6pt solid #999; }
 figcaption { font-size: 9pt; margin-top: 4pt; text-align: center; }
 figcaption b { display: block; }
-.toc { width: 100%; border: none; font-size: 10pt; }
-.toc td { border: none; padding: 1.5pt 0; }
+.toc { width: 100%; border: none; font-size: 9pt; line-height: 1.15; }
+.toc td { border: none; padding: 0.6pt 0; }
 .toc td.n { text-align: right; width: 1.2cm; }
 .toc tr.l2 td:first-child { padding-left: 14pt; }
 .toc tr.l3 td:first-child { padding-left: 28pt; }
-.toc tr.l1 td { font-weight: bold; padding-top: 5pt; }
+.toc tr.l1 td { font-weight: bold; padding-top: 3pt; }
 .note { border-left: 3pt solid #555; padding: 3pt 8pt; background: #f5f5f5; font-size: 9.5pt; margin: 4pt 0 10pt; }
 .check { list-style: none; padding-left: 6pt; }
 table.ic td:first-child, table.nc td:first-child { white-space: nowrap; }
@@ -70,6 +70,10 @@ figure.diagram { margin: 6pt 0 12pt; }
 .check li::before { content: "☐  "; }
 p.lead { break-after: avoid; }
 .check li { break-inside: avoid; }
+.figs { display: grid; grid-template-columns: 1fr 1fr; gap: 4pt 12pt; align-items: start; margin: 4pt 0 8pt; }
+.figs figure { margin: 0 0 6pt; }
+.figs figure img { max-height: 5.3cm; }
+.figs figcaption { font-size: 7.5pt; }
 </style>
 </head>
 <body>
@@ -115,7 +119,7 @@ p.lead { break-after: avoid; }
 </table>
 
 <!-- ================= ÍNDICE ================= -->
-<h1 class="doc pagebreak">Índice</h1>
+<h1 class="doc" style="margin:16pt 0 8pt">Índice</h1>
 <table class="toc">
   <tr class="l1"><td>1. Introdução</td><td class="n">{{pg:s1}}</td></tr>
   <tr class="l2"><td>1.1 Objetivo</td><td class="n">{{pg:s1-1}}</td></tr>
@@ -320,31 +324,16 @@ p.lead { break-after: avoid; }
 </table>
 
 <h3 id="s2-2-3">2.2.3 Ambiente Jenkins</h3>
-<p>O ambiente é iniciado localmente com:</p>
-<pre>docker compose -f docker-compose.jenkins.yml up -d --build</pre>
-<p>A interface fica em <code>http://localhost:8081</code>, mapeada para a porta 8080 do container <code>petclinic-jenkins</code>. Os dados do Jenkins, incluindo o usuário criado no Setup Wizard e a configuração do job, ficam no volume <code>jenkins_home</code>.</p>
-<p>O Compose também inicia o container <code>petclinic-docker</code>, baseado em Docker-in-Docker, em modo privilegiado. O Jenkins acessa esse daemon pela rede interna do Compose em TLS; o endpoint Docker não é publicado numa porta do host. Imagens e containers de build ficam no volume <code>docker_data</code>; os certificados do canal TLS ficam em volumes próprios. Essa configuração permite que as etapas de aceite e lançamento usem Docker sem montar o socket do host.</p>
-<p>Para encerrar os containers preservando os dados:</p>
-<pre>docker compose -f docker-compose.jenkins.yml down</pre>
-<p>Não se usa <code>down -v</code> durante o trabalho, pois a opção remove também os volumes persistentes. A instância está acessível localmente; não foi configurado servidor público, domínio, proxy HTTPS ou acesso remoto ao Jenkins.</p>
+<p>O ambiente sobe localmente com <code>docker compose -f docker-compose.jenkins.yml up -d --build</code> e é encerrado, preservando os dados, com <code>docker compose -f docker-compose.jenkins.yml down</code> (nunca <code>down -v</code>, que apaga os volumes). A interface fica em <code>http://localhost:8081</code> (container <code>petclinic-jenkins</code>); usuário, job e histórico ficam no volume <code>jenkins_home</code>.</p>
+<p>O Compose também inicia o container <code>petclinic-docker</code> (Docker-in-Docker, privilegiado), acessado pelo Jenkins em TLS pela rede interna, sem expor o daemon no host e sem montar o socket do host. Imagens e containers de build ficam no volume <code>docker_data</code>. Não foi configurado servidor público, domínio, proxy HTTPS ou acesso remoto ao Jenkins.</p>
 
 <h3 id="s2-2-4">2.2.4 Job e Gatilhos</h3>
-<p>Foi criado o job Multibranch Pipeline <code>petclinic-cicd</code>, apontado para <code>https://github.com/VitorCostaVianna/petclinic-cicd</code> e com caminho do script <code>Jenkinsfile</code>. O repositório é público. Para evitar o limite baixo de consultas anônimas da API do GitHub durante a indexação, o Jenkins usa uma credencial de leitura chamada <code>github-readonly</code>. O token fica armazenado no cofre de credenciais do Jenkins e não é versionado.</p>
+<p style="text-align:left">Foi criado o job Multibranch Pipeline <code>petclinic-cicd</code>, apontado para <code>https://github.com/VitorCostaVianna/petclinic-cicd</code> e com caminho do script <code>Jenkinsfile</code>. O repositório é público. Para evitar o limite baixo de consultas anônimas da API do GitHub durante a indexação, o Jenkins usa uma credencial de leitura chamada <code>github-readonly</code>. O token fica armazenado no cofre de credenciais do Jenkins e não é versionado.</p>
 <p>O job indexa o repositório periodicamente a cada dois minutos. O <code>Jenkinsfile</code> também declara os gatilhos GitHub Push e Poll SCM (<code>H/2 * * * *</code>), mas um webhook do GitHub não foi configurado. Portanto, o mecanismo de atualização comprovado é a varredura periódica; não há dependência de ngrok. A descoberta de tags também é processada pelo job; o estágio de lançamento restringe a publicação a tags no formato <code>vX.Y.Z</code>.</p>
 
 <h3 id="s2-2-5">2.2.5 Etapas e Credenciais do Pipeline</h3>
-<table>
-  <thead><tr><th style="width:4cm">Etapa</th><th>Ação</th></tr></thead>
-  <tbody>
-  <tr><td>Build</td><td>Executa <code>./mvnw -B --no-transfer-progress -DskipTests package</code>.</td></tr>
-  <tr><td>Testes de unidade</td><td>Executa <code>./mvnw -B --no-transfer-progress test</code> e publica os relatórios Surefire/JUnit.</td></tr>
-  <tr><td>Testes de integração</td><td>Executa os objetivos Failsafe <code>integration-test</code> e <code>verify</code> e publica os relatórios JUnit.</td></tr>
-  <tr><td>Cobertura</td><td>Gera o relatório JaCoCo, publica a cobertura e interrompe o pipeline abaixo dos mínimos (85% de instruções, 75% de branches, 85% de linhas).</td></tr>
-  <tr><td>Teste de aceitação</td><td>Executa <code>ci/acceptance.sh</code> (P4), que sobe a aplicação e o Chrome em containers, roda os testes <code>*AT</code> e publica o relatório JUnit e os screenshots de falha.</td></tr>
-  <tr><td>Lançamento</td><td>Executa somente em tag <code>vX.Y.Z</code>; constrói e publica a imagem no Docker Hub e chama <code>ci/deploy.sh</code>, artefatos sob responsabilidade da P5.</td></tr>
-</tbody>
-</table>
-<p>Relação entre os requisitos de pipeline do trabalho e os estágios do <code>Jenkinsfile</code>:</p>
+<p>O <code>Jenkinsfile</code> tem os estágios <i>Build</i> (<code>./mvnw package</code> sem testes), <i>Testes de unidade</i> (<code>./mvnw test</code>), <i>Testes de integração</i> (Failsafe), <i>Cobertura</i> (JaCoCo, com mínimos de 85% de instruções, 75% de branches e 85% de linhas), <i>Teste de aceitação</i> (<code>ci/acceptance.sh</code>) e <i>Lançamento</i> (só em tags <code>vX.Y.Z</code>). O que cada estágio bloqueia está na seção 3.2.1.</p>
+<p class="lead">Relação entre os requisitos de pipeline do trabalho e os estágios:</p>
 <table>
   <thead><tr><th style="width:2.3cm">Etapa exigida</th><th>Requisito</th><th style="width:3.8cm">Estágio no Jenkins</th><th style="width:4cm">Situação em 29/11/2026</th></tr></thead>
   <tbody>
@@ -374,15 +363,17 @@ p.lead { break-after: avoid; }
 
 <h3 id="s2-2-8">2.2.8 Evidências da Configuração</h3>
 <p>As capturas abaixo documentam o acesso e a configuração do job, a descoberta da branch e a execução do pipeline. Senhas e tokens aparecem mascarados na interface.</p>
+<div class="figs">
 <figure><img src="../imagens/jenkins-login.png"><figcaption><b>Figura 1 — Acesso à instância local do Jenkins</b></figcaption></figure>
 <figure><img src="../imagens/jenkins-fonte-github.png"><figcaption><b>Figura 2 — Repositório e credencial da fonte GitHub</b></figcaption></figure>
 <figure><img src="../imagens/jenkins-script-e-scan.png"><figcaption><b>Figura 3 — Jenkinsfile e intervalo de varredura</b></figcaption></figure>
 <figure><img src="../imagens/jenkins-job-detectado.png"><figcaption><b>Figura 4 — Branch descoberta pelo job multibranch</b></figcaption></figure>
 <figure><img src="../imagens/jenkins-estagios-pipeline.png"><figcaption><b>Figura 5 — Resultado dos estágios do pipeline</b>Build, testes unitários, testes de integração e cobertura passaram. A etapa de aceitação falhou pela ausência do script da P4, ainda não entregue naquele momento; o lançamento foi ignorado após essa falha.</figcaption></figure>
 <figure><img src="../imagens/jenkins-testes-cobertura.png"><figcaption><b>Figura 6 — Resultados de testes e cobertura JaCoCo</b></figcaption></figure>
+</div>
 
 <!-- ================= 3 ================= -->
-<h1 id="s3" class="pagebreak">3. O Programa de Gerenciamento de Configuração</h1>
+<h1 id="s3">3. O Programa de Gerenciamento de Configuração</h1>
 
 <h2 id="s3-1">3.1 Identificação da Configuração</h2>
 
@@ -523,15 +514,7 @@ p.lead { break-after: avoid; }
   <li><b>MINOR</b>: funcionalidade ou capacidade nova compatível (ex.: novo estágio de pipeline que muda a entrega).</li>
   <li><b>PATCH</b>: correção sem mudança de comportamento.</li>
 </ul>
-<p>Versões previstas:</p>
-<table class="keep">
-  <thead><tr><th style="width:3cm">Versão</th><th>Conteúdo</th></tr></thead>
-  <tbody>
-  <tr><td><code>v1.0.0-rc.1</code></td><td>Pipeline completo funcionando até o aceite</td></tr>
-  <tr><td><code>v1.0.0</code></td><td>Primeira release entregue (imagem no Docker Hub e deploy)</td></tr>
-  <tr><td><code>v1.0.1</code> ...</td><td>Correções posteriores (ex.: rollback testado)</td></tr>
-</tbody>
-</table>
+<p>Versões previstas: <code>v1.0.0-rc.1</code> (pipeline completo até o aceite), <code>v1.0.0</code> (primeira release, com imagem no Docker Hub e deploy) e <code>v1.0.1</code> em diante para correções (seção 4).</p>
 
 <h4>Rollback e reconstrução</h4>
 <p>Voltar a uma baseline anterior significa reimplantar a imagem Docker da tag anterior (responsabilidade da P5, seção 3.3.1); o código não é revertido com <code>reset</code>, e sim com um PR de reversão (<code>git revert</code>) para preservar o histórico. Cada baseline pode ser reconstruída a partir de: tag Git + <code>pom.xml</code>/<code>Jenkinsfile</code>/<code>Dockerfile</code> da tag + número do build do Jenkins. A seção 3.3.2 descreve como isso é verificado.</p>
@@ -657,36 +640,20 @@ p.lead { break-after: avoid; }
 <p>Quando um estágio falha, os seguintes são pulados ("skipped due to earlier failure"). Isso foi comprovado no Jenkins com duas branches de demonstração: um teste quebrado (o pipeline para em <i>Testes de unidade</i>) e uma exigência de 99% de cobertura (o pipeline para em <i>Cobertura</i>). Assim, uma mudança que quebra testes nunca chega ao aceite nem ao lançamento.</p>
 
 <h4>Registro e rastreabilidade</h4>
-<table class="keep">
-  <thead><tr><th style="width:3cm">Pergunta</th><th>Onde está</th></tr></thead>
-  <tbody>
-  <tr><td>O quê</td><td>Diff do PR e commits (<code>git log</code>, <code>git show</code>)</td></tr>
-  <tr><td>Quem</td><td>Autor dos commits e revisor que aprovou o PR</td></tr>
-  <tr><td>Quando</td><td>Datas dos commits, do merge e do build</td></tr>
-  <tr><td>Por quê</td><td>Descrição do PR, <i>issue</i> e mensagem do commit</td></tr>
-  <tr><td>Resultado</td><td>Build do Jenkins associado ao commit: estágios, relatórios JUnit e cobertura JaCoCo</td></tr>
-  <tr><td>Em qual versão</td><td><code>CHANGELOG.md</code> e tag <code>vX.Y.Z</code> (seção 3.1.2)</td></tr>
-</tbody>
-</table>
-<p>Esses registros alimentam o relatório de status e as auditorias (seção 3.3.2).</p>
+<p>Cada mudança responde <b>o quê</b> (diff do PR e commits), <b>quem</b> (autor e revisor), <b>quando</b> (datas do commit, do merge e do build), <b>por quê</b> (descrição do PR e mensagem do commit), <b>com que resultado</b> (build do Jenkins com JUnit e JaCoCo) e <b>em qual versão</b> (<code>CHANGELOG.md</code> e tag). Esses registros alimentam o relatório de status e as auditorias (seção 3.3.2).</p>
 
-<h4>Exemplo real: testes de unidade da P3</h4>
-<ol>
-  <li><b>Solicitação e análise:</b> o trabalho exige testes de unidade no estágio de commit. Os ICs afetados são IC-05 (testes de unidade, da P3), IC-19 (<code>CHANGELOG.md</code>) e IC-16 (inventário), da P1, e IC-09 (<code>Jenkinsfile</code>, da P2) para o limite de cobertura.</li>
-  <li><b>Branch:</b> <code>feature/p3-testes-unidade</code>, criada a partir da <code>main</code>.</li>
-  <li><b>Implementação:</b> um commit <code>test:</code> por classe testada (34 testes em <code>BaseEntityTest</code>, <code>NamedEntityTest</code>, <code>OwnerTest</code>, <code>PetTest</code>, <code>VisitTest</code>, <code>VetTest</code>, <code>VetsTest</code> e <code>WebConfigurationTest</code>), mais um commit <code>ci:</code> para o limite de cobertura e um <code>docs:</code> para o <code>CHANGELOG.md</code> e o inventário.</li>
-  <li><b>PR:</b> aberto para a <code>main</code> (PR #3). Por tocar IC-09 (P2), IC-16 e IC-19 (P1), a revisão coube ao P2, dono do <code>Jenkinsfile</code>.</li>
-  <li><b>Validação:</b> ao rodar no Jenkins, a validação encontrou dois defeitos no limite de cobertura. O plugin ignorava o mínimo sem um máximo e, quando reprovava, não interrompia o pipeline. Os dois foram corrigidos no mesmo PR com commits <code>fix:</code>, sem reescrever o histórico. O pipeline apontou o problema antes de a mudança chegar à <code>main</code>.</li>
-  <li><b>Revisão e integração:</b> aprovação pelo P2 em 18/11/2026 e integração por "Rebase and merge", que levou para a <code>main</code> cada commit do PR com sua autoria.</li>
-</ol>
+<h4>Exemplo real: testes de unidade da P3 (PR #3)</h4>
+<p>A P3 criou a branch <code>feature/p3-testes-unidade</code> e fez um commit <code>test:</code> por classe testada (34 testes em 8 classes), um <code>ci:</code> com o limite de cobertura no <code>Jenkinsfile</code> e um <code>docs:</code> no <code>CHANGELOG.md</code> e no inventário. Como o PR tocava ICs da P2 (IC-09) e da P1 (IC-16, IC-19), a revisão coube ao P2. Ao rodar no Jenkins, o pipeline revelou dois defeitos no limite de cobertura (o plugin ignorava o mínimo sem um máximo e, ao reprovar, não interrompia o pipeline), corrigidos no próprio PR com commits <code>fix:</code>, sem reescrever o histórico. O P2 aprovou em 18/11/2026 e o PR foi integrado por "Rebase and merge".</p>
 
 <h4>Evidências no Jenkins</h4>
 <p>As capturas abaixo foram feitas numa instância local do Jenkins, criada com a mesma configuração versionada (<code>docker-compose.jenkins.yml</code>) e o mesmo <code>Jenkinsfile</code>. As branches <code>demo/*</code> existem apenas num clone local, usado para provocar as falhas; elas nunca foram enviadas ao GitHub nem integradas.</p>
+<div class="figs">
 <figure><img src="../imagens/jenkins-p3-estagios-verde.png"><figcaption><b>Figura 8 — Pipeline da branch <code>feature/p3-testes-unidade</code></b>Build, testes de unidade, testes de integração e cobertura passaram. O teste de aceitação falhou porque <code>ci/acceptance.sh</code> (P4) ainda não existia. O lançamento só roda em tags <code>vX.Y.Z</code>.</figcaption></figure>
 <figure><img src="../imagens/jenkins-p3-resultados-testes.png"><figcaption><b>Figura 9 — Resultados de teste publicados (JUnit)</b>123 testes passando: 111 de unidade (77 do upstream e 34 da P3) e 12 de integração (P1).</figcaption></figure>
 <figure><img src="../imagens/jenkins-p3-cobertura-jacoco.png"><figcaption><b>Figura 10 — Cobertura publicada (JaCoCo)</b>90% das instruções, 87% dos branches e 95% das linhas, acima dos mínimos de 85%, 75% e 85%.</figcaption></figure>
 <figure><img src="../imagens/jenkins-p3-teste-quebrado.png"><figcaption><b>Figura 11 — Um teste quebrado bloqueia a mudança</b>Na branch <code>demo/teste-quebrado</code>, uma asserção de <code>VetsTest</code> foi alterada de propósito. O estágio <i>Testes de unidade</i> falha e os estágios seguintes são pulados.</figcaption></figure>
-<figure><img src="../imagens/jenkins-p3-cobertura-baixa.png"><figcaption><b>Figura 12 — Cobertura abaixo do mínimo bloqueia a mudança</b>Na branch <code>demo/cobertura-baixa</code>, o mínimo de instruções foi elevado para 99%. Nos builds #3 e #4, o estágio <i>Cobertura</i> falha e interrompe o pipeline. O build #2 é anterior à correção descrita no item 5 do exemplo acima: nele a cobertura ainda não bloqueava o pipeline.</figcaption></figure>
+<figure><img src="../imagens/jenkins-p3-cobertura-baixa.png"><figcaption><b>Figura 12 — Cobertura abaixo do mínimo bloqueia a mudança</b>Na branch <code>demo/cobertura-baixa</code>, o mínimo de instruções foi elevado para 99%. Nos builds #3 e #4, o estágio <i>Cobertura</i> falha e interrompe o pipeline. O build #2 é anterior à correção descrita no exemplo acima: nele a cobertura ainda não bloqueava o pipeline.</figcaption></figure>
+</div>
 
 <h3 id="s3-2-2">3.2.2 CCB (Conselho de Controle de Mudanças)</h3>
 <p>O projeto não tem um conselho separado da equipe: <b>o CCB é formado pelos cinco integrantes (P1 a P5)</b>, e o P1, como responsável pela GC, o coordena. Para que o processo não pare a cada mudança, o CCB atua em dois níveis.</p>
@@ -762,18 +729,7 @@ p.lead { break-after: avoid; }
 <p>Esta seção define como o grupo registra e informa o estado dos ICs (relatório de status, ou <i>contabilização da configuração</i>) e como verifica se as baselines estão íntegras (auditorias). O relatório responde "em que estado está cada IC e o que mudou". A auditoria responde "a baseline faz o que deveria e corresponde ao que está versionado".</p>
 
 <h4>Fontes de informação</h4>
-<p>O grupo não mantém registro paralelo. Todo dado do relatório e da auditoria sai de uma fonte que já existe e que pode ser consultada de novo:</p>
-<table>
-  <thead><tr><th style="width:3.4cm">Fonte</th><th>O que fornece</th><th>Como consultar</th></tr></thead>
-  <tbody>
-  <tr><td>Git (<code>main</code> e tags)</td><td>commits, autores, datas, versões</td><td><code>git log --oneline</code>, <code>git tag -l</code>, <code>git show &lt;tag&gt;</code></td></tr>
-  <tr><td>Pull Requests no GitHub</td><td>o quê, quem pediu, quem aprovou, quando integrou (seção 3.2.1)</td><td>aba <i>Pull requests</i> ou <code>gh pr list --state merged</code></td></tr>
-  <tr><td>Jenkins</td><td>resultado de cada estágio por commit, relatórios JUnit, cobertura JaCoCo, aceite</td><td>job <code>petclinic-cicd</code> → branch → build</td></tr>
-  <tr><td><code>CHANGELOG.md</code></td><td>mudanças por versão</td><td>arquivo na raiz</td></tr>
-  <tr><td><code>docs/inventario-testes.md</code></td><td>quantidade de testes por tipo e por pessoa</td><td>arquivo em <code>docs/</code></td></tr>
-  <tr><td>Docker Hub</td><td>imagens publicadas e suas tags (P5)</td><td>página do repositório da imagem</td></tr>
-</tbody>
-</table>
+<p>O grupo não mantém registro paralelo: todo dado do relatório e da auditoria sai de uma fonte existente e consultável de novo. São elas o Git (<code>git log</code>, <code>git tag -l</code>, <code>git show &lt;tag&gt;</code>: commits, autores, datas e versões), os Pull Requests no GitHub (<code>gh pr list --state merged</code>: o quê, quem pediu, quem aprovou e quando integrou), o Jenkins (job <code>petclinic-cicd</code>: resultado de cada estágio, JUnit, JaCoCo e aceite), o <code>CHANGELOG.md</code> (mudanças por versão), o <code>docs/inventario-testes.md</code> (testes por tipo e por pessoa) e o Docker Hub (imagens publicadas e suas tags, P5).</p>
 
 <h4>Relatórios de status</h4>
 <table>
@@ -841,7 +797,8 @@ p.lead { break-after: avoid; }
 </tbody>
 </table>
 
-<h4>Exemplo real: relatório de status de 24/11/2026</h4>
+<h4>Relatório de status atual (29/11/2026)</h4>
+<p>Primeiro relatório levantado pela P4 em 24/11/2026 e atualizado na consolidação deste Plano.</p>
 <table class="keep">
   <caption>Mudanças integradas na main</caption>
   <thead><tr><th>PR</th><th>Branch</th><th>Autor</th><th>Aprovação</th><th>Integrado em</th></tr></thead>
@@ -850,40 +807,19 @@ p.lead { break-after: avoid; }
   <tr><td>#2</td><td><code>feature/p2-jenkins</code></td><td>P2</td><td>1 (P1)</td><td>17/11/2026</td></tr>
   <tr><td>#3</td><td><code>feature/p3-testes-unidade</code></td><td>P3</td><td>1 (P2)</td><td>18/11/2026</td></tr>
   <tr><td>#4</td><td><code>docs/p3-controle-mudancas</code></td><td>P3</td><td>1 (P2)</td><td>18/11/2026</td></tr>
+  <tr><td>#5</td><td><code>feature/p4-teste-aceitacao</code></td><td>P4</td><td>1 (P1)</td><td>25/11/2026</td></tr>
 </tbody>
 </table>
-<table>
-  <caption>Testes e cobertura</caption>
-  <thead><tr><th>Tipo</th><th>Quantidade</th><th>Responsável</th><th>Fonte</th></tr></thead>
+<table class="keep">
+  <caption>Situação dos ICs e das baselines</caption>
+  <thead><tr><th style="width:3.4cm">Situação</th><th>Itens</th></tr></thead>
   <tbody>
-  <tr><td>Upstream (<code>*Tests</code>)</td><td>77</td><td>—</td><td>inventário de testes</td></tr>
-  <tr><td>Unidade do grupo (<code>*Test</code>)</td><td>34</td><td>P3</td><td>inventário de testes</td></tr>
-  <tr><td>Integração (<code>*IT</code>)</td><td>12</td><td>P1</td><td>inventário de testes</td></tr>
-  <tr><td>Aceitação (<code>*AT</code>)</td><td>2 (em PR)</td><td>P4</td><td><code>OwnerRegistrationAT</code></td></tr>
+  <tr><td>ICs entregues na <code>main</code></td><td>IC-01 a IC-10, IC-14 a IC-16, IC-18 a IC-20</td></tr>
+  <tr><td>ICs em andamento ou pendentes</td><td>IC-17 (slides, P4); IC-11 e IC-12 (Dockerfile, deploy e imagem, P5); IC-13 parcial (NC-02)</td></tr>
+  <tr><td>Testes</td><td>77 do upstream (<code>*Tests</code>), 34 de unidade da P3 (<code>*Test</code>), 12 de integração da P1 (<code>*IT</code>) e 2 de aceitação da P4 (<code>*AT</code>); cobertura de 90% de instruções, 87% de branches e 95% de linhas (Figura 10)</td></tr>
+  <tr><td>Baselines</td><td>BL-0: commit <code>500158f</code>. BL-1 vigente: commit <code>968f9c4</code> (PR #5). BL-2 e BL-3 ainda não criadas: dependem do aceite verde na <code>main</code> (NC-04) e da parte da P5. A única tag existente, <code>1.5.x</code>, é herdada do upstream e não é baseline do grupo.</td></tr>
 </tbody>
 </table>
-<p>Cobertura do último build verde até o estágio Cobertura: 90% de instruções, 87% de branches e 95% de linhas (Figura 10).</p>
-<table>
-  <caption>Status dos ICs</caption>
-  <thead><tr><th style="width:3.4cm">Situação</th><th>ICs</th></tr></thead>
-  <tbody>
-  <tr><td>Entregue na <code>main</code></td><td>IC-01 a IC-06, IC-08, IC-09, IC-10, IC-14 a IC-16, IC-18 a IC-20</td></tr>
-  <tr><td>Em andamento</td><td>IC-07 (testes de aceitação, P4), IC-17 (slides, P4)</td></tr>
-  <tr><td>Pendente</td><td>IC-11 (Dockerfile, P5), IC-12 (imagem Docker, P5); IC-13 parcial (NC-02)</td></tr>
-</tbody>
-</table>
-<table>
-  <caption>Baselines</caption>
-  <thead><tr><th style="width:2cm">Baseline</th><th>Situação</th></tr></thead>
-  <tbody>
-  <tr><td>BL-0</td><td>commit <code>500158f</code> identificado; tag opcional <code>v0.0.0-upstream</code> não criada</td></tr>
-  <tr><td>BL-1</td><td>ativa: cada merge na <code>main</code> (último: PR #4)</td></tr>
-  <tr><td>BL-2</td><td>não criada: depende do estágio de aceitação verde (NC-04)</td></tr>
-  <tr><td>BL-3</td><td>não criada: depende do Dockerfile, da imagem e do deploy (P5)</td></tr>
-</tbody>
-</table>
-<p>A única tag do repositório é <code>1.5.x</code>, herdada do upstream. Ela não segue o padrão <code>vX.Y.Z</code> e não é baseline do grupo.</p>
-<p><b>Atualização em 29/11/2026 (consolidação):</b> o PR #5 (<code>feature/p4-teste-aceitacao</code>, P4) foi aprovado pelo P1 e integrado em 25/11/2026, levando IC-07 para a <code>main</code> (2 testes <code>*AT</code> e o <code>ci/acceptance.sh</code>). A BL-1 vigente é o commit <code>968f9c4</code>. Situação dos ICs: IC-07 passa a "entregue na <code>main</code>"; IC-17 (slides) segue em andamento; IC-11 e IC-12 (P5) seguem pendentes; IC-13 segue parcial (NC-02). A NC-01 foi fechada nesta consolidação e a NC-05 foi registrada.</p>
 
 <!-- ================= 4 ================= -->
 <h1 id="s4">4. Marcos</h1>
@@ -921,7 +857,7 @@ p.lead { break-after: avoid; }
 </tbody>
 </table>
 <h4>Treinamento</h4>
-<p>Não houve treinamento formal. A capacitação é feita pela documentação do próprio repositório, que todo integrante lê antes do primeiro PR:</p>
+<p>Não houve treinamento formal. A capacitação vem da documentação do repositório, lida antes do primeiro PR, e da primeira revisão de cada integrante, em que o revisor aponta os desvios das convenções e o pipeline mostra na hora quando um teste ou a cobertura quebram:</p>
 <ul>
   <li><code>CONTRIBUTING.md</code>: fluxo de branches, PR, commits, convenção de testes, donos de cada área e versionamento;</li>
   <li><code>.github/pull_request_template.md</code>: checklist que guia autor e revisor;</li>
@@ -929,22 +865,20 @@ p.lead { break-after: avoid; }
   <li>seção 2.2 deste Plano: como subir e operar o Jenkins localmente;</li>
   <li>documentação oficial das convenções e ferramentas (referências 5 a 8).</li>
 </ul>
-<p>Na prática, a primeira revisão de cada integrante funciona como treinamento: o revisor aponta no PR os desvios das convenções, e o pipeline mostra de imediato quando um teste ou a cobertura quebram.</p>
+
 
 <!-- ================= 6 ================= -->
 <h1 id="s6">6. Controle de Software do Subfornecedor e do Fornecedor</h1>
-<p>O projeto incorpora software desenvolvido fora do grupo. Cada fonte externa entra com versão fixada e passa pelo mesmo controle de mudanças de qualquer IC.</p>
+<p>O projeto incorpora software desenvolvido fora do grupo. Cada fonte externa entra com versão fixada e passa pelo mesmo controle de mudanças de qualquer IC. As credenciais desses serviços (GitHub e Docker Hub) não entram no repositório: ficam no cofre do Jenkins.</p>
 <table>
   <thead><tr><th style="width:3.6cm">Fornecedor</th><th>O que fornece</th><th>Como é controlado</th></tr></thead>
   <tbody>
   <tr><td>Spring PetClinic (upstream <code>spring-projects/spring-petclinic</code>)</td><td>Código da aplicação e testes <code>*Tests</code> (IC-01, IC-02, IC-08, IC-18)</td><td>Congelado no commit <code>500158f</code> (BL-0). O remote <code>upstream</code> é só para consulta: atualizações do upstream não são integradas automaticamente. Se o grupo decidir incorporar alguma, ela entra por PR, com aprovação do CCB pleno, e é registrada no <code>CHANGELOG.md</code>. Os testes do upstream não são alterados nem apagados.</td></tr>
-  <tr><td>Dependências Maven (Maven Central)</td><td>Spring Boot 4.1.0 e bibliotecas (JUnit, Selenium, H2, etc.)</td><td>Versões fixadas no <code>pom.xml</code> (IC-03), pelo parent do Spring Boot e por versões explícitas. Mudar uma versão é uma mudança <code>build:</code> com PR e pipeline verde.</td></tr>
-  <tr><td>Maven</td><td>Ferramenta de build</td><td>Versão fixada no Maven Wrapper (IC-04).</td></tr>
+  <tr><td>Dependências Maven (Maven Central)</td><td>Spring Boot 4.1.0 e bibliotecas (JUnit, Selenium, H2, etc.)</td><td>Versões fixadas no <code>pom.xml</code> (IC-03), pelo parent do Spring Boot e por versões explícitas. O próprio Maven tem versão fixada no Maven Wrapper (IC-04). Mudar uma versão é uma mudança <code>build:</code> com PR e pipeline verde.</td></tr>
   <tr><td>Imagens Docker de terceiros</td><td><code>jenkins/jenkins:lts-jdk21</code>, <code>docker:27-dind</code>, <code>docker:27-cli</code>, <code>eclipse-temurin:17-jre</code>, <code>selenium/standalone-chrome:4.43.0-20260404</code></td><td>Referenciadas nos arquivos versionados (IC-07, IC-10). A imagem do Selenium tem tag fixa; as demais usam a linha de versão (<code>lts</code>, <code>27</code>, <code>17</code>). Uma troca de imagem passa por PR do dono do IC.</td></tr>
   <tr><td>Plugins Jenkins</td><td>Pipeline, Git, GitHub, JUnit, JaCoCo e outros</td><td>Listados em <code>jenkins/plugins.txt</code> (IC-10) e instalados na construção da imagem do Jenkins.</td></tr>
 </tbody>
 </table>
-<p>Credenciais de serviços externos (GitHub e Docker Hub) não são software do fornecedor e não entram no repositório: ficam no cofre do Jenkins (seção 3.1.1).</p>
 
 </body>
 </html>
