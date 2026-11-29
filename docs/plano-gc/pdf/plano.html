@@ -223,7 +223,7 @@ p.lead { break-after: avoid; }
   <li>Conventional Commits 1.0.0. <code>https://www.conventionalcommits.org/pt-br/</code></li>
   <li>Keep a Changelog 1.1.0. <code>https://keepachangelog.com/pt-BR/1.1.0/</code></li>
   <li>Documentação do Jenkins. <code>https://www.jenkins.io/doc/</code></li>
-  <li><code>CONTRIBUTING.md</code>, <code>CLAUDE.md</code> e <code>CHANGELOG.md</code> do repositório <code>petclinic-cicd</code> (fluxo de branches, commits, convenção de testes e histórico de mudanças).</li>
+  <li><code>CONTRIBUTING.md</code> e <code>CHANGELOG.md</code> do repositório <code>petclinic-cicd</code> (fluxo de branches, commits, convenção de testes e histórico de mudanças).</li>
   <li><code>docs/inventario-testes.md</code> do repositório <code>petclinic-cicd</code> (testes existentes e do grupo).</li>
 </ol>
 <p>Os itens 9 e 10 estão no repositório do projeto (seção 3.1.1, IC-14, IC-16 e IC-19) e podem ser obtidos em qualquer baseline pela tag correspondente.</p>
@@ -413,7 +413,7 @@ p.lead { break-after: avoid; }
   <tr><td>IC-11</td><td>Dockerfile da aplicação e script de deploy <i>(previsto)</i></td><td>Entrega</td><td><code>Dockerfile</code>, <code>ci/deploy.sh</code></td><td>arquivos na raiz e em <code>ci/</code></td><td>P5</td></tr>
   <tr><td>IC-12</td><td>Imagem Docker</td><td>Artefato de release</td><td>Docker Hub</td><td><code>&lt;usuario&gt;/petclinic-cicd:X.Y.Z</code></td><td>P5</td></tr>
   <tr><td>IC-13</td><td>Pacote executável (<code>.jar</code>)</td><td>Artefato de build</td><td>gerado em <code>target/</code> a cada build; deve ser arquivado como artefato do build no Jenkins (pendente, NC-02)</td><td><code>spring-petclinic-&lt;versão&gt;.jar</code></td><td>P2</td></tr>
-  <tr><td>IC-14</td><td>Documentos do repositório</td><td>Documentação</td><td><code>README.md</code>, <code>CONTRIBUTING.md</code>, <code>CLAUDE.md</code>, <code>.github/pull_request_template.md</code></td><td>nomes fixos</td><td>P1</td></tr>
+  <tr><td>IC-14</td><td>Documentos do repositório</td><td>Documentação</td><td><code>README.md</code>, <code>CONTRIBUTING.md</code>, <code>.github/pull_request_template.md</code></td><td>nomes fixos</td><td>P1</td></tr>
   <tr><td>IC-15</td><td>Plano de Gerenciamento de Configuração</td><td>Documentação</td><td><code>docs/plano-gc/*.md</code> (seções originais) e PDF consolidado</td><td><code>NN-secao.md</code>; PDF pela versão do documento (cabeçalho e Histórico da Revisão)</td><td>P1 (montagem); seções por pessoa</td></tr>
   <tr><td>IC-16</td><td>Inventário de testes</td><td>Documentação</td><td><code>docs/inventario-testes.md</code></td><td>nome fixo</td><td>P1</td></tr>
   <tr><td>IC-17</td><td>Slides da apresentação</td><td>Documentação</td><td>definido pela P4 (PDF)</td><td><code>slides-vX.Y.Z.pdf</code></td><td>P4</td></tr>
@@ -444,7 +444,7 @@ p.lead { break-after: avoid; }
 │   └── test/java/…/petclinic/         testes *Tests (IC-08), *Test (IC-05),
 │                                      it/*IT (IC-06), acceptance/*AT (IC-07)
 ├── CHANGELOG.md                       histórico de mudanças (IC-19)
-├── CONTRIBUTING.md, CLAUDE.md, README.md   documentos do repositório (IC-14)
+├── CONTRIBUTING.md, README.md          documentos do repositório (IC-14)
 ├── .editorconfig, .gitattributes      formatação e fim de linha (IC-18)
 ├── docker-compose.jenkins.yml         ambiente Jenkins + Docker-in-Docker (IC-10)
 ├── Jenkinsfile                        pipeline (IC-09)
