@@ -6,7 +6,7 @@ set -euo pipefail
 export MSYS_NO_PATHCONV=1
 cd "$(dirname "$0")/.."
 
-SELENIUM_IMAGE="selenium/standalone-chrome:4.43.0-20260404"
+SELENIUM_IMAGE="ghcr.io/seleniumhq/standalone-chromium:147.0.7727.55-chromedriver-147.0.7727.55-grid-4.43.0-20260404"
 WAIT_SECONDS=120
 
 shopt -s nullglob
