@@ -5,13 +5,15 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e
 
 ## [Não lançado]
 
+## [1.0.0] - 2026-12-03
+
 ### Adicionado
 - `CLAUDE.md`, `CONTRIBUTING.md` e template de Pull Request.
 - Testes de integração (`*IT`) para donos, pets, visitas e veterinários, executados pelo maven-failsafe-plugin.
 - Rascunhos do Plano de Gerência de Configuração em `docs/plano-gc/`.
 - 34 testes de unidade (`*Test`) para `BaseEntity`, `NamedEntity`/`Person`, `Owner`, `Pet`, `Visit`, `Vet`, `Vets` e `WebConfiguration`.
 - `Jenkinsfile`: o estágio *Cobertura* falha o build se o JaCoCo ficar abaixo de 85% de instruções, 75% de branches ou 85% de linhas.
-- Teste de aceitação com Selenium (`OwnerRegistrationAT`, profile Maven `acceptance`) e `ci/acceptance.sh`, que sobe a aplicação e o Chrome em containers, roda o teste e remove os containers. Usa um Dockerfile provisório (`ci/acceptance.Dockerfile`) até o Dockerfile da P5.
+- Teste de aceitação com Selenium (`OwnerRegistrationAT`, profile Maven `acceptance`) e `ci/acceptance.sh`, que cria uma imagem temporária a partir do JAR, sobe a aplicação e o Chromium em containers, executa os dois cenários e remove os containers ao final.
 - `Jenkinsfile`: o estágio *Teste de aceitação* publica o relatório JUnit e os screenshots de falha.
 - Seção 6 (Relatório de Status e Auditorias) do Plano de GC.
 - Plano de GC consolidado no modelo RUP (versão 1.0) em `docs/plano-gc/plano-gc.pdf`, com a fonte HTML e o script que gera o PDF em `docs/plano-gc/pdf/`.
